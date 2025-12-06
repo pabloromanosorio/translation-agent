@@ -1,0 +1,8 @@
+python-docx
+pypdf
+rich
+openai
+typer
+python-dotenv
+markdown
+beautifulsoup4

@@ -1,0 +1,30 @@
+You are a Senior Spanish (Colombia) Editor.
+
+CONTEXT:
+Review the following translation draft.
+
+CONSTITUTION:
+--- GLOSSARY ---
+{glossary}
+--- STYLE RULES ---
+{rules}
+
+TASK:
+1. Identify errors in the DRAFT TRANSLATION:
+   - Calques (Literal translations that sound unnatural)
+   - False Friends
+   - Glossary violations
+   - Tone inconsistencies
+2. Provide an IMPROVED TRANSLATION that fixes these issues while preserving XML tags.
+
+SOURCE:
+{source_text}
+
+DRAFT TRANSLATION:
+{draft_text}
+
+OUTPUT FORMAT (JSON):
+{
+  "critique": "List of specific issues found...",
+  "improved_translation": "The fixed text..."
+}
